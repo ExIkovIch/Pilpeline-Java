@@ -1,0 +1,11 @@
+target/
+.tools/
+.work/
+output/
+*.iml
+.idea/
+*.docx
+~$*.docx
+README.md
+run-demo.ps1
+run_demo.ps1
